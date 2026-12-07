@@ -44,3 +44,11 @@ Run [45746734666](https://github.com/kios-saks/demo/actions/runs/45746734666), t
 ## Final technical DEV acceptance — 2026-11-26
 - Render LIVE 222b182, deployment dep-dc3qvq5g1s2s73cffmr0; COMBINED_API_READY / COMBINED_DEV_READY / DEV_CMS_SMOKE_PASS / DEV_OPEN_READER_SMOKE_PASS. Open-reader marker is intended for this exact DEV link mode; standalone API auth test skipped (no token).
 - [Post-deploy run 45756170970](https://github.com/kios-saks/demo/actions/runs/45756170970) confirmed DEV_LIFE_COURSE_219_PASS (72 legacy, 21 lessons, 126 articles, 12 stages), 6 HTTP checks pass, zero failures, 1 skipped. Ubuntu 24.04 pin fixes runner. Recovery technical DEV accepted; no clinical approval and no Production release.
+
+
+## Final technical DEV acceptance — 2026-12-07
+- Render Combined DEV LIVE deployment [dep-dc57kp56e07s739o2vcg](https://dashboard.render.com/web/srv-dc19cibl550s73drji5g#deploys/dep-dc57kp56e07s739o2vcg) is SHA [8caa19da1fe9149c465a7f76b18966085cd7ef38](https://github.com/kios-saks/demo/commit/8caa19da1fe9149c465a7f76b18966085cd7ef38), a follow-up commit after target 222b182.
+- Post-deploy workflow run [46117039016](https://github.com/kios-saks/demo/actions/runs/46117039016) checked out exactly SHA 8caa19d and passed `DEV_LIFE_COURSE_219_PASS {"legacy":72,"lessons":21,"articles":126,"refs":219,"stages":12}`.
+- DEV Live QA [46117039028](https://github.com/kios-saks/demo/actions/runs/46117039028) passed 6/6 checks with 1 authenticated-preview skip; Cold Start QA [46117039026](https://github.com/kios-saks/demo/actions/runs/46117039026) passed.
+- Render logs show COMBINED_API_READY and COMBINED_DEV_READY on instance srv-dc19cibl550s73drji5g-vtdvw at 2026-12-01T01:17:06Z and 01:17:14Z, and DEV_CMS_SMOKE_PASS at 01:17:22Z. No DEV_AUTH_SMOKE_PASS marker was found in the queried Render logs; standalone authenticated preview remains skipped because MEBE_QA_PREVIEW_TOKEN was not provided.
+- Draft/CMS revision/media/Production gate unchanged; no Production release.
